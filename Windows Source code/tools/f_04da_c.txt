@@ -1,0 +1,1071 @@
+2a0b:04da FUN_2a0b_04da size=16142
+
+undefined2 FUN_2a0b_04da(void)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar2 = 0;
+  do {
+    if (1 < iVar2) {
+      for (iVar2 = 0; iVar2 < 2; iVar2 = iVar2 + 1) {
+        if (PL16(iVar2,964) < 0x11) {
+          PL16(iVar2,964) = 0x10;
+        }
+        FUN_2a0b_007a((int)(undefined2 *)&G_3838 + iVar2 * 0x52f,0x3d42,
+                      (int)(undefined2 *)&G_383A + iVar2 * 0x52f,0x3d42);
+      }
+      FUN_2260_75be();
+      if (G_341D == 0) {
+        for (iVar2 = 0; iVar2 < 2; iVar2 = iVar2 + 1) {
+          if (P0 == 0x01) {
+            *(undefined2 *)(iVar2 * 2 + 0x96) = 1;
+          }
+        }
+        FUN_3315_0ab8();
+        for (iVar2 = 4; iVar2 < 0xc4; iVar2 = iVar2 + 1) {
+          FUN_3604_0234(G_C050 + ((undefined2 *)&G_9DD0)[iVar2] + 0x10,G_C052,
+                        G_0B62 + ((undefined2 *)&G_9DD0)[iVar2] + 0x10,G_0B64,
+                        0x90);
+        }
+        FUN_3cc2_0002(1);
+        G_341D = 4000;
+        for (iVar2 = 0; iVar2 < 2; iVar2 = iVar2 + 1) {
+          if (*(int *)(iVar2 * 2 + 0x96) < 1) {
+            if (0 < G_30B8) {
+              G_30B8 = G_30B8 + -1;
+              *(undefined2 *)(iVar2 * 2 + 0x96) = 1;
+            }
+          }
+          else {
+            *(undefined2 *)(iVar2 * 2 + 0x96) = 0;
+          }
+        }
+      }
+      else {
+        G_341D = G_341D + -1;
+      }
+      for (iVar2 = 0; iVar2 < 2; iVar2 = iVar2 + 1) {
+        if (P0 == 0x01) {
+          if (P1 == 0x01) {
+            if (PL16(iVar2,957) < 1) {
+              P2 = 0x1f;
+              P31 = 0;
+              P1 = 0;
+              if (iVar2 == 0) {
+                FUN_3047_000c(0x9d8,0x3d42,0x15,2);
+              }
+              else {
+                FUN_3047_000c(0x9e0,0x3d42,0xd,3);
+              }
+              P2 = 0;
+              P4 = 0;
+            }
+          }
+          else if ((PL16(iVar2,953) < 1) &&
+                  (((P2 == 12 &&
+                    (P19 == '\b')) ||
+                   ((P2 == 13 &&
+                    (P20 == '\b')))))) {
+            if (*(int *)(iVar2 * 2 + 0x96) == 0) {
+              P0 = 0;
+              for (iVar2 = 0; iVar2 < 7; iVar2 = iVar2 + 1) {
+                FUN_1efc_000c(iVar2);
+              }
+            }
+            else {
+              piVar1 = (int *)(iVar2 * 2 + 0x96);
+              *piVar1 = *piVar1 + -1;
+              PL16(iVar2,953) = 100;
+              *(undefined2 *)(iVar2 * 2 + 0x994) = 0x13;
+              P2 = 0x11;
+              P27 = 0;
+            }
+          }
+          if (G_0094 <= PL16(iVar2,961)) {
+            G_0094 = PL16(iVar2,961);
+          }
+          if (P2 == 0x0f) {
+            if ((((P23 < 0x01) ||
+                 (0x03 < P23)) &&
+                (((P23 < 0x05 ||
+                  ('\a' < P23)) &&
+                 ((P23 < 9 ||
+                  ('\v' < P23)))))) &&
+               ((P23 < 13 ||
+                (0x13 < P23)))) {
+              P24 =
+                   P24 + -1;
+              if ((P24 < 0x01) &&
+                 (P24 = 0,
+                 P25 == 0)) {
+                P2 = 0;
+                P4 = 0;
+              }
+            }
+            else {
+              P23 =
+                   P23 + 0x01;
+              piVar1 = (int *)&P964;
+              *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                 P23
+                                                 * 3 + 0x34dd) *
+                                  (int)P3;
+            }
+          }
+        }
+      }
+      if ((G_3474 == 0) && (G_39A3 == 0)) {
+        if (G_30B8 == 0) {
+          return 0;
+        }
+        if (G_099C == 0) {
+          G_099C = 200;
+        }
+        else {
+          if (G_099C == 1) {
+            G_099C = 0;
+            return 0;
+          }
+          G_099C = G_099C + -1;
+        }
+      }
+      return 2;
+    }
+    if (P0 == 0x01) {
+      if (P2 == 0x1f) {
+        P31 =
+             P31 + 0x01;
+      }
+      else if (P2 == 0x1e) {
+        P30 =
+             P30 + 0x01;
+        if (P30 == 0x03) {
+          P2 = 0;
+          P4 = 0;
+        }
+      }
+      else {
+        if (P2 == '\a') {
+          P13 =
+               P13 + 0x01;
+          P14 =
+               P14 + 0x01;
+          if (0x04 < P14) {
+            P2 = 5;
+            P12 =
+                 P13;
+          }
+        }
+        else if (P2 == 0x05) {
+          P12 =
+               P12 + 0x01;
+        }
+        else if (P2 == 0x01) {
+          P6 =
+               P6 + 0x01;
+          if (P1 == 0x01) {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + P3 * 0xc;
+          }
+          else {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P6 *
+                                               3 + 0x34bc) *
+                                (int)P3;
+          }
+        }
+        else if (P2 == 0x1a) {
+          P11 =
+               P11 + 0x01;
+          if (P1 == 0x01) {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P11 *
+                                               3 + 0x3738) *
+                                (int)P3;
+          }
+          else {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P11 *
+                                               3 + 0x35f1) *
+                                (int)P3;
+          }
+          P14 =
+               P14 + 0x01;
+          if (0x04 < P14) {
+            P2 = 0x19;
+            P10 =
+                 P11;
+          }
+        }
+        else if (P2 == 0x19) {
+          P10 =
+               P10 + 0x01;
+          if (P1 == 0x01) {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P10 *
+                                               3 + 0x371a) *
+                                (int)P3;
+          }
+          else {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P10 *
+                                               3 + 0x35d3) *
+                                (int)P3;
+          }
+        }
+        else if (P2 == 0x02) {
+          P9 =
+               P9 + 0x01;
+          if (P1 == 0x01) {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P9 *
+                                               3 + 0x3756) *
+                                (int)P3;
+          }
+          else {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P9 *
+                                               3 + 0x34cb) *
+                                (int)P3;
+          }
+        }
+        else if (P2 == '\b') {
+          P28 =
+               P28 + 0x01;
+          piVar1 = (int *)&P964;
+          *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                             P28 * 3
+                                            + 0x360f) *
+                              (int)P3;
+        }
+        else if (P2 == 0x13) {
+          P29 =
+               P29 + 0x01;
+          piVar1 = (int *)&P964;
+          *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                             P29 * 3
+                                            + 0x3528) *
+                              (int)P3;
+        }
+        else if (P2 == 0x10) {
+          P26 =
+               P26 + 0x01;
+          piVar1 = (int *)&P964;
+          *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                             P26 * 3
+                                            + 0x3537) *
+                              (int)P3;
+        }
+        else {
+          if (P2 != 0x11) {
+            if (P2 == 9) {
+              P16 =
+                   P16 + 0x01;
+              if (P1 == 0x01) {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3484)
+                                                         [iVar2 * 0x52f] * 3 + 0x361e) *
+                                    (int)P3;
+              }
+              else {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3484)
+                                                         [iVar2 * 0x52f] * 3 + 0x361e) *
+                                    (int)P3;
+              }
+            }
+            else if (P2 == 10) {
+              P17 =
+                   P17 + 0x01;
+              if (P1 == 0x01) {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3485)
+                                                         [iVar2 * 0x52f] * 3 + 0x3795) *
+                                    (int)P3;
+              }
+              else {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3485)
+                                                         [iVar2 * 0x52f] * 3 + 0x362d) *
+                                    (int)P3;
+              }
+            }
+            else if (P2 == 12) {
+              P19 =
+                   P19 + 0x01;
+              if (P1 == 0x01) {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3487)
+                                                         [iVar2 * 0x52f] * 3 + 0x37a4) *
+                                    (int)P3;
+              }
+              else {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3487)
+                                                         [iVar2 * 0x52f] * 3 + 0x363c) *
+                                    (int)P3;
+              }
+              *(undefined2 *)(iVar2 * 2 + 0x994) = 0x13;
+            }
+            else if (P2 == 13) {
+              P20 =
+                   P20 + 0x01;
+              if (P1 == 0x01) {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3488)
+                                                         [iVar2 * 0x52f] * 3 + 0x37c2) *
+                                    (int)P3;
+              }
+              else {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3488)
+                                                         [iVar2 * 0x52f] * 3 + 0x365a) *
+                                    (int)P3;
+              }
+              *(undefined2 *)(iVar2 * 2 + 0x994) = 0x13;
+            }
+            else {
+              if (P2 != 0x0e) {
+                if (P2 == 0x12) {
+                  P22 =
+                       P22 + 0x01;
+                  piVar1 = (int *)&P964;
+                  *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                     (char)((undefined1 *)&G_348A)
+                                                           [iVar2 * 0x52f] * 3 + 0x3519) *
+                                      (int)P3;
+                }
+                else if (P2 == '(') {
+                  P1251 =
+                       P1251 + 0x01;
+                  piVar1 = (int *)&P964;
+                  *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                     (char)((undefined1 *)&G_3957)
+                                                           [iVar2 * 0x52f] * 3 + 0x3968) *
+                                      (int)P3;
+                }
+                else if (P2 == ')') {
+                  P1250 =
+                       P1250 + 0x01;
+                  piVar1 = (int *)&P964;
+                  *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                     (char)((undefined1 *)&G_3956)
+                                                           [iVar2 * 0x52f] * 3 + 0x3959) *
+                                      (int)P3;
+                }
+                goto LAB_2a0b_1430;
+              }
+              P21 =
+                   P21 + 0x01;
+              if (P1 == 0x01) {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3489)
+                                                         [iVar2 * 0x52f] * 3 + 0x37e0) *
+                                    (int)P3;
+              }
+              else {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3489)
+                                                         [iVar2 * 0x52f] * 3 + 0x3678) *
+                                    (int)P3;
+              }
+              *(undefined2 *)(iVar2 * 2 + 0x994) = 0x13;
+            }
+            goto LAB_2a0b_3e83;
+          }
+          P27 =
+               P27 + 0x01;
+          piVar1 = (int *)&P964;
+          *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                             P27 * 3
+                                            + 0x355b) *
+                              (int)P3;
+        }
+LAB_2a0b_1430:
+        if (KEY0 == 0) {
+          if (KEY1 == 0) {
+            if (KEY2 == 0) {
+              if (KEY3 == 0) {
+                if (P2 == 0x03) {
+                  P2 = 0;
+                  P4 = 0;
+                  P5 = 0;
+                }
+              }
+              else {
+                if ((((P2 != 0x12) &&
+                     (P2 != '(')) &&
+                    (((P2 != ')' &&
+                      ((((P2 != 0x10 &&
+                         (P2 != 0x11)) &&
+                        (P2 != 0x05)) &&
+                       ((P2 != '\a' &&
+                        (P2 != 0x02)))))) &&
+                     (P2 != 0x19)))) &&
+                   ((((P2 != 0x1a &&
+                      (P2 != '\b')) &&
+                     (P2 != 0x13)) &&
+                    ((P2 != 0x0f ||
+                     ((P2 == 0x0f &&
+                      (P24 == 0)))))))) {
+                  P25 = 0;
+                  P2 = 3;
+                  P5 =
+                       P5 + 0x01;
+                  piVar1 = (int *)&P966;
+                  *piVar1 = *piVar1 + 4;
+                }
+                if (G_09C0 == 1) {
+                  piVar1 = (int *)&P966;
+                  *piVar1 = *piVar1 + 4;
+                }
+              }
+            }
+            else {
+              if (((((P2 != 0x12) &&
+                    (P2 != '(')) &&
+                   (P2 != ')')) &&
+                  (((P2 != 0x10 &&
+                    (P2 != 0x11)) &&
+                   ((P2 != 0x05 &&
+                    ((P2 != '\a' &&
+                     (P2 != 0x02)))))))) &&
+                 ((P2 != 0x19 &&
+                  ((((P2 != 0x1a &&
+                     (P2 != '\b')) &&
+                    (P2 != 0x13)) &&
+                   ((P2 != 0x0f ||
+                    ((P2 == 0x0f &&
+                     (P24 == 0)))))))))) {
+                P25 = 0;
+                P2 = 3;
+                P5 =
+                     P5 + 0x01;
+                piVar1 = (int *)&P966;
+                *piVar1 = *piVar1 + -4;
+              }
+              if (G_09C0 == 1) {
+                piVar1 = (int *)&P966;
+                *piVar1 = *piVar1 + -4;
+              }
+            }
+          }
+          else {
+            if (G_09C0 == 1) {
+              P3 = 1;
+              if (KEY2 == 0) {
+                if (KEY3 != 0) {
+                  piVar1 = (int *)&P966;
+                  *piVar1 = *piVar1 + 4;
+                }
+              }
+              else {
+                piVar1 = (int *)&P966;
+                *piVar1 = *piVar1 + -4;
+              }
+            }
+            if (((((P2 != 0x12) &&
+                  (P2 != '(')) &&
+                 (P2 != ')')) &&
+                (((P2 != 0x0f &&
+                  (P2 != 0x10)) &&
+                 ((P2 != 0x11 &&
+                  ((P2 != 0x05 &&
+                   (P2 != '\a')))))))) &&
+               ((P2 != 0x02 &&
+                ((((P2 != 0x19 &&
+                   (P2 != 0x1a)) &&
+                  (P2 != '\b')) &&
+                 (P2 != 0x13)))))) {
+              if (P2 == 0x01) {
+                if (P3 == -1) {
+                  P2 = 0;
+                }
+              }
+              else {
+                P3 = 1;
+              }
+              if (((P2 != 0x0f) ||
+                  ((P2 == 0x0f &&
+                   (P24 == 0)))) &&
+                 ((P2 != 0x01 ||
+                  (P3 != 0x01)))) {
+                P25 = 0;
+                P2 = 3;
+                P5 =
+                     P5 + 0x01;
+                if (P1 == 0x01) {
+                  piVar1 = (int *)&P964;
+                  *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                     (char)((undefined1 *)&G_3479)
+                                                           [iVar2 * 0x52f] * 3 + 0x36d8) *
+                                      (int)P3;
+                }
+                else {
+                  piVar1 = (int *)&P964;
+                  *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                     (char)((undefined1 *)&G_3479)
+                                                           [iVar2 * 0x52f] * 3 + 0x34a7) *
+                                      (int)P3;
+                }
+                if (KEY2 == 0) {
+                  if (KEY3 != 0) {
+                    piVar1 = (int *)&P966;
+                    *piVar1 = *piVar1 + 4;
+                  }
+                }
+                else {
+                  piVar1 = (int *)&P966;
+                  *piVar1 = *piVar1 + -4;
+                }
+              }
+            }
+            if ((P2 == 0x05) ||
+               (P2 == '\a')) {
+              piVar1 = (int *)&P964;
+              *piVar1 = *piVar1 + 4;
+            }
+          }
+        }
+        else {
+          if (G_09C0 == 1) {
+            P3 = 0xff;
+            if (KEY2 == 0) {
+              if (KEY3 != 0) {
+                piVar1 = (int *)&P966;
+                *piVar1 = *piVar1 + 4;
+              }
+            }
+            else {
+              piVar1 = (int *)&P966;
+              *piVar1 = *piVar1 + -4;
+            }
+          }
+          if ((((((((P2 != 0x0f) &&
+                   (P2 != 0x10)) &&
+                  (P2 != 0x11)) &&
+                 ((P2 != 0x12 &&
+                  (P2 != '(')))) &&
+                (P2 != ')')) &&
+               ((P2 != 0x05 &&
+                (P2 != '\a')))) &&
+              ((P2 != 0x02 &&
+               (((P2 != 0x19 &&
+                 (P2 != 0x1a)) &&
+                (P2 != '\b')))))) &&
+             (P2 != 0x13)) {
+            if (P2 == 0x01) {
+              if (P3 == 0x01) {
+                P2 = 0;
+              }
+            }
+            else {
+              P3 = 0xff;
+            }
+            if (((P2 != 0x0f) ||
+                ((P2 == 0x0f &&
+                 (P24 == 0)))) &&
+               ((P2 != 0x01 ||
+                (P3 != -1)))) {
+              P25 = 0;
+              P2 = 3;
+              P5 =
+                   P5 + 0x01;
+              if (P1 == 0x01) {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3479)
+                                                         [iVar2 * 0x52f] * 3 + 0x36d8) *
+                                    (int)P3;
+              }
+              else {
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_3479)
+                                                         [iVar2 * 0x52f] * 3 + 0x34a7) *
+                                    (int)P3;
+              }
+              if (KEY2 == 0) {
+                if (KEY3 != 0) {
+                  piVar1 = (int *)&P966;
+                  *piVar1 = *piVar1 + 4;
+                }
+              }
+              else {
+                piVar1 = (int *)&P966;
+                *piVar1 = *piVar1 + -4;
+              }
+            }
+          }
+          if ((P2 == 0x05) ||
+             (P2 == '\a')) {
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + -4;
+          }
+        }
+        if (((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9a4)] == 0) {
+          if (((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9a6)] != 0) {
+            if ((P2 == 0x01) &&
+               (P3 == -1)) {
+              P2 = 0;
+            }
+            ((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9a6)] = 0;
+            P7 = 0;
+            if ((((((P8 < 0x01) ||
+                   (P2 == 0x01)) ||
+                  (P2 == 0x02)) ||
+                 ((P2 == 0x19 ||
+                  (P2 == 0x1a)))) ||
+                (P2 == '\b')) ||
+               ((((P2 == 0x13 ||
+                  (P2 == 0x12)) ||
+                 ((P2 == '(' ||
+                  (((P2 == ')' ||
+                    (P2 == 0x10)) ||
+                   (P2 == 0x11)))))) ||
+                ((P2 == 0x05 ||
+                 (P2 == '\a')))))) {
+              P8 = 5;
+            }
+            else {
+              P2 = 1;
+              P6 = 1;
+              P8 = 0;
+              P7 = 0;
+              piVar1 = (int *)&P964;
+              *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                 P6
+                                                 * 3 + 0x36ed) *
+                                  (int)P3;
+            }
+          }
+        }
+        else {
+          if ((P2 == 0x01) &&
+             (P3 == 0x01)) {
+            P2 = 0;
+          }
+          ((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9a4)] = 0;
+          P8 = 0;
+          if (((((P7 < 0x01) ||
+                (P2 == 0x01)) ||
+               (P2 == 0x02)) ||
+              (((P2 == 0x19 ||
+                (P2 == 0x1a)) ||
+               ((P2 == '\b' ||
+                ((P2 == 0x13 ||
+                 (P2 == 0x12)))))))) ||
+             ((P2 == '(' ||
+              ((((P2 == ')' ||
+                 (P2 == 0x10)) ||
+                (P2 == 0x11)) ||
+               ((P2 == 0x05 ||
+                (P2 == '\a')))))))) {
+            P7 = 5;
+          }
+          else {
+            P2 = 1;
+            P6 = 1;
+            P8 = 0;
+            P7 = 0;
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P6 *
+                                               3 + 0x36ed) *
+                                (int)P3;
+          }
+        }
+        if (0 < P7) {
+          P7 =
+               P7 + -1;
+        }
+        if (0 < P8) {
+          P8 =
+               P8 + -1;
+        }
+        if (((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9ac)] == 0) {
+          if (((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9ae)] == 0) {
+            if ((((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9b0)] != 0) &&
+               (((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9b0)] = 0,
+               P1 == 0)) {
+              if (PL16(iVar2,1022) < 6) {
+                if (((0 < PL16(iVar2,1022)) &&
+                    (P2 != 0x10)) &&
+                   (P2 != 0x11)) {
+                  piVar1 = (int *)&P1022;
+                  *piVar1 = *piVar1 + -1;
+                  P2 = 0x11;
+                  P27 = 0;
+                }
+              }
+              else {
+                PL16(iVar2,1022) = 0;
+                P1 = 1;
+                if (iVar2 == 0) {
+                  FUN_3047_000c(0x9c8,0x3d42,0x1b,2);
+                }
+                else {
+                  FUN_3047_000c(0x9d0,0x3d42,0x1f,3);
+                }
+                PL16(iVar2,957) = 100;
+                PL16(iVar2,959) = 100;
+                P2 = 0x1e;
+                P30 = 0;
+              }
+            }
+          }
+          else {
+            ((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9ae)] = 0;
+            if ((((P2 != 0x05) &&
+                 (P2 != '\a')) &&
+                (P2 != 0x10)) &&
+               (((P2 != 0x11 &&
+                 (P2 != 0x02)) &&
+                ((P2 != 0x19 &&
+                 (P2 != 0x1a)))))) {
+              if (P2 == 0x01) {
+                P2 = 0x19;
+                P10 = 0;
+                P10 =
+                     P10 + 0x01;
+              }
+              else {
+                P2 = 5;
+                P12 = 0;
+                P12 =
+                     P12 + 0x01;
+              }
+              P14 = 0;
+              P15 = 0;
+            }
+          }
+        }
+        else {
+          ((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9ac)] = 0;
+          if ((((((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9ae)] == 0) ||
+               (P2 == 0x11)) ||
+              ((P2 == 0x12 ||
+               (((P2 == '(' ||
+                 (P2 == ')')) ||
+                (P2 == 0x10)))))) ||
+             (((P2 == 0x11 ||
+               (P2 == 0x05)) ||
+              ((P2 == '\a' ||
+               (((P2 == 0x02 ||
+                 (P2 == 0x19)) ||
+                ((P2 == 0x1a ||
+                 ((PL16(iVar2,953) < 5 ||
+                  (P1 != 0)))))))))))) {
+            if (((KEY2 == 0) &&
+                (KEY3 == 0)) ||
+               (((((P2 != 0x0f ||
+                   (P1 != 0)) ||
+                  (P23 < '\v')) ||
+                 (12 < P23)) &&
+                ((P2 != '(' &&
+                 (P2 != ')')))))) {
+              if ((P2 == 0x05) &&
+                 (P14 == 0)) {
+                P2 = 7;
+                P13 =
+                     P12;
+                P23 = 0;
+                FUN_348d_023c(1);
+              }
+              else if ((P2 == 0x19) &&
+                      (P14 == 0)) {
+                P2 = 0x1a;
+                P11 =
+                     P10;
+                P23 = 0;
+                FUN_348d_023c(1);
+              }
+              else if (P2 == 0x01) {
+                P2 = 2;
+                P9 = 0;
+                P23 = 0;
+                FUN_348d_023c(1);
+              }
+              else if (P2 == '(') {
+                FUN_348d_023c(1);
+                for (iVar3 = 0; iVar3 < 7; iVar3 = iVar3 + 1) {
+                  if (OB8(iVar3,1) == '2') {
+                    P2 = 0x29;
+                    P1250 = 0;
+                    piVar1 = (int *)(iVar2 * 2 + 0x9c2);
+                    *piVar1 = *piVar1 + 1;
+                    piVar1 = (int *)&OB8(iVar3,1445);
+                    *piVar1 = *piVar1 + -5;
+                    if (OB16(iVar3,1445) < 1) {
+                      OB8(iVar3,1) = 0xe;
+                      OB8(iVar3,33) = 0;
+                      P2 = 0;
+                      P4 = 0;
+                      *(undefined2 *)(iVar2 * 2 + 0x9c2) = 0;
+                    }
+                    else if (*(int *)(iVar2 * 2 + 0x9c2) < 3) {
+                      OB8(iVar3,1) = 0x33;
+                      OB8(iVar3,57) = 0;
+                    }
+                    else {
+                      OB8(iVar3,1) = 0xc;
+                      OB8(iVar3,27) = 0;
+                      P2 = 0;
+                      P4 = 0;
+                      *(undefined2 *)(iVar2 * 2 + 0x9c2) = 0;
+                    }
+                    piVar1 = (int *)&P961;
+                    *piVar1 = *piVar1 + 5;
+                    ((undefined2 *)&G_346A)[iVar2 * 2] = iVar3;
+                    ((undefined2 *)&G_346C)[iVar2 * 2] = 9;
+                    break;
+                  }
+                }
+              }
+              else if ((((P2 != '\a') &&
+                        (P2 != 0x12)) &&
+                       (P2 != '(')) &&
+                      (((((P2 != ')' &&
+                          (P2 != 0x10)) &&
+                         ((P2 != 0x05 &&
+                          ((P2 != 0x11 &&
+                           (P2 != 0x19)))))) &&
+                        (P2 != 0x02)) &&
+                       (P2 != 0x1a)))) {
+                if ((P2 == 0x0f) ||
+                   (P23 != 0)) {
+                  if (((P23 == 0x04) ||
+                      (((P23 == '\b' ||
+                        (P23 == 13)) ||
+                       (0 < P24)))) ||
+                     (P25 == 0x01)) {
+                    if (0x12 < P23) {
+                      P23 = 0;
+                    }
+                    P23 =
+                         P23 + 0x01;
+                    piVar1 = (int *)&P964;
+                    *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                       (char)((undefined1 *)&G_348B)
+                                                             [iVar2 * 0x52f] * 3 + 0x34dd) *
+                                        (int)P3;
+                    P25 = 0;
+                  }
+                }
+                else {
+                  P2 = 0xf;
+                  P23 = 1;
+                  piVar1 = (int *)&P964;
+                  *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                     (char)((undefined1 *)&G_348B)
+                                                           [iVar2 * 0x52f] * 3 + 0x34dd) *
+                                      (int)P3;
+                  P24 = 4;
+                }
+              }
+            }
+            else {
+              for (iVar3 = 0; iVar3 < 7; iVar3 = iVar3 + 1) {
+                if ((((OB8(iVar3,0) == 0x01) &&
+                     (OB16(iVar3,1457) < 100)) &&
+                    ((OB16(iVar3,1505) == 0 &&
+                     ((OB8(iVar3,1) != 12 &&
+                      (OB8(iVar3,1) != 13)))))) &&
+                   ((((OB8(iVar3,1) != 0x0e &&
+                      ((((OB8(iVar3,1) != 'e' &&
+                         (OB8(iVar3,1) != 0x14)) &&
+                        (OB8(iVar3,1) != 0x15)) &&
+                       ((OB8(iVar3,1) != 0x16 &&
+                        (OB16(iVar3,1465) + -8 <=
+                         PL16(iVar2,966))))))) &&
+                     (PL16(iVar2,966) <=
+                      OB16(iVar3,1465) + 8)) &&
+                    (((((OB16(iVar3,1475) <=
+                         PL16(iVar2,964) &&
+                        (PL16(iVar2,964) <=
+                         OB16(iVar3,1479))) ||
+                       ((OB16(iVar3,1475) <=
+                         PL16(iVar2,964) + 0x14 &&
+                        (PL16(iVar2,964) + 0x14 <=
+                         OB16(iVar3,1479))))) &&
+                      (P3 == -1)) ||
+                     ((((OB16(iVar3,1475) <=
+                         PL16(iVar2,964) + 0x28 &&
+                        (PL16(iVar2,964) + 0x28 <=
+                         OB16(iVar3,1479))) ||
+                       ((OB16(iVar3,1475) <=
+                         PL16(iVar2,964) + 0x46 &&
+                        (PL16(iVar2,964) + 0x46 <=
+                         OB16(iVar3,1479))))) &&
+                      (P3 == 0x01)))))))) {
+                  if (0x45 < PL16(iVar2,1248)) {
+                    piVar1 = (int *)&OB8(iVar3,1445);
+                    *piVar1 = *piVar1 + -8;
+                    piVar1 = (int *)&P1248;
+                    *piVar1 = *piVar1 + 1;
+                  }
+                  piVar1 = (int *)&OB8(iVar3,1445);
+                  *piVar1 = *piVar1 + -8;
+                  piVar1 = (int *)&P961;
+                  *piVar1 = *piVar1 + P22 *
+                                      G_00B0 * 10;
+                  ((undefined2 *)&G_346A)[iVar2 * 2] = iVar3;
+                  ((undefined2 *)&G_346C)[iVar2 * 2] = 9;
+                  if (0 < OB16(iVar3,1445)) {
+                    FUN_348d_023c(0);
+                    OB8(iVar3,1) = 0xd;
+                    OB8(iVar3,30) = 1;
+                    OB8(iVar3,2) =
+                         P3;
+                    break;
+                  }
+                  FUN_348d_023c(5);
+                  OB8(iVar3,1) = 0x65;
+                  OB8(iVar3,36) = 1;
+                  OB8(iVar3,2) =
+                       P3;
+                  P2 = 0x12;
+                  P22 = 0;
+                }
+              }
+              if (iVar3 == 7) {
+                P23 =
+                     P23 + 0x01;
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_348B)
+                                                         [iVar2 * 0x52f] * 3 + 0x34dd) *
+                                    (int)P3;
+                P25 = 0;
+              }
+              else {
+                P22 = 0;
+                P2 = 0x12;
+                P22 =
+                     P22 + 0x01;
+                piVar1 = (int *)&P964;
+                *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                   (char)((undefined1 *)&G_348A)
+                                                         [iVar2 * 0x52f] * 3 + 0x3519) *
+                                    (int)P3;
+              }
+            }
+          }
+          else {
+            P23 = 0;
+            P26 = 0;
+            ((undefined1 *)&G_1646)[*(int *)(iVar2 * 0xe + 0x9ae)] = 0;
+            if (PL16(iVar2,1248) < 0x46) {
+              P2 = 0x10;
+              P26 =
+                   P26 + 0x01;
+              piVar1 = (int *)&P964;
+              *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                                 P26
+                                                 * 3 + 0x3537) *
+                                  (int)P3;
+              piVar1 = (int *)&P953;
+              *piVar1 = *piVar1 + -2;
+            }
+            else {
+              P2 = 0x11;
+              P27 = 0;
+              piVar1 = (int *)&P953;
+              *piVar1 = *piVar1 + -2;
+            }
+          }
+        }
+        if ((P2 == 0x03) &&
+           (P1 != 0x01)) {
+          for (iVar3 = 0; iVar3 < 7; iVar3 = iVar3 + 1) {
+            if (((((OB8(iVar3,0) == 0x01) &&
+                  (OB8(iVar3,1) == 0x03)) &&
+                 ((OB16(iVar3,1457) < 100 &&
+                  (OB16(iVar3,1505) == 0)))) &&
+                (((OB16(iVar3,1465) + -4 <=
+                   PL16(iVar2,966) &&
+                  (PL16(iVar2,966) <=
+                   OB16(iVar3,1465) + -1)) ||
+                 ((OB16(iVar3,1465) + 1 <=
+                   PL16(iVar2,966) &&
+                  (PL16(iVar2,966) <=
+                   OB16(iVar3,1465) + 4)))))) &&
+               (((((OB16(iVar3,1475) <=
+                    PL16(iVar2,964) + 0x28 &&
+                   (PL16(iVar2,964) + 0x28 <=
+                    OB16(iVar3,1479))) ||
+                  ((OB16(iVar3,1475) <=
+                    PL16(iVar2,964) + 0x1e &&
+                   (PL16(iVar2,964) + 0x1e <=
+                    OB16(iVar3,1479))))) &&
+                 (P3 == -1)) ||
+                ((((OB16(iVar3,1475) <=
+                    PL16(iVar2,964) + 0x50 &&
+                   (PL16(iVar2,964) + 0x50 <=
+                    OB16(iVar3,1479))) ||
+                  ((OB16(iVar3,1475) <=
+                    PL16(iVar2,964) + 0x46 &&
+                   (PL16(iVar2,964) + 0x46 <=
+                    OB16(iVar3,1479))))) &&
+                 (P3 == 0x01)))))) {
+              if (0x45 < PL16(iVar2,1248)) {
+                piVar1 = (int *)&P1248;
+                *piVar1 = *piVar1 + 1;
+              }
+              piVar1 = (int *)&P961;
+              *piVar1 = *piVar1 + P22 *
+                                  G_00B0 * 10;
+              ((undefined2 *)&G_346A)[iVar2 * 2] = iVar3;
+              ((undefined2 *)&G_346C)[iVar2 * 2] = 9;
+              OB8(iVar3,1) = 0x32;
+              OB8(iVar3,54) = 0;
+              OB8(iVar3,2) =
+                   -P3;
+              break;
+            }
+          }
+          if (iVar3 != 7) {
+            P1251 = 0;
+            P2 = 0x28;
+            P1251 =
+                 P1251 + 0x01;
+            piVar1 = (int *)&P964;
+            *piVar1 = *piVar1 + (int)*(char *)(iVar2 * 0x52f +
+                                               P1251 *
+                                               3 + 0x3519) *
+                                (int)P3;
+          }
+        }
+      }
+LAB_2a0b_3e83:
+      piVar1 = (int *)(iVar2 * 2 + 0x994);
+      *piVar1 = *piVar1 + -1;
+      if (*(int *)(iVar2 * 2 + 0x994) < 1) {
+        *(undefined2 *)(iVar2 * 2 + 0x994) = 0;
+      }
+    }
+    iVar2 = iVar2 + 1;
+  } while( true );
+}
+
+

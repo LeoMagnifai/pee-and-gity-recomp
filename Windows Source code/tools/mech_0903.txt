@@ -1,0 +1,337 @@
+0903 push bp
+0904 mov bp, sp
+0906 push si
+0907 mov al, byte ptr es:[bx + 2]   ;P
+091C cwde 
+091D cmp ax, 0x1f
+0920 jbe 0x925
+0922 jmp 0x1c37
+0925 mov bx, ax
+0927 shl bx, 1
+0929 jmp word ptr cs:[bx + 0x92e]
+092E jle 0x93b
+0930 adc ax, 0x2d10
+0933 adc ax, word ptr [bp + 0x370c]
+0937 sbb al, 0x4a
+0939 push ss
+093A aaa 
+093B sbb al, 0x52
+093D pop ss
+093E aaa 
+093F sbb al, 0x6e
+0941 or word ptr [bp + 0xa], si
+0944 aaa 
+0945 sbb al, 0x20
+0947 sbb word ptr [bx + si], bp
+0949 sbb dh, byte ptr [bx + si]
+094B sbb cx, word ptr [bp + 0x370d]
+094F sbb al, 0x37
+0951 sbb al, 0x37
+0953 sbb al, 0x37
+0955 sbb al, 0x37
+0957 sbb al, 0x37
+0959 sbb al, 0x37
+095B sbb al, 0x37
+095D sbb al, 0x37
+095F sbb al, 0x1d
+0961 adc word ptr [di], sp
+0963 adc dh, byte ptr [bx]
+0965 sbb al, 0x37
+0967 sbb al, 0x37
+0969 sbb al, 0x3a
+096B adc al, 0x42
+096D adc ax, 0x468a
+0970 push es
+0971 cwde 
+0972 mov dx, 0x52f
+0975 mul dx
+0977 mov bx, ax
+0979 add bx, 0x3474
+097D push ds
+097E pop es
+097F mov al, byte ptr es:[bx + 3]
+0983 cwde 
+0984 push ax
+0985 mov al, byte ptr [bp + 6]   ;P
+0999 cwde 
+099A mov dx, 0x52f
+099D mul dx
+099F push es
+09A0 push bx
+09A1 mov bx, ax
+09A3 add bx, 0x3474
+09A7 push ds
+09A8 pop es
+09A9 mov al, byte ptr es:[bx + 0x10]
+09AD cwde 
+09AE mov dx, 3
+09B1 mul dx
+09B3 pop bx
+09B4 pop es
+09B5 add bx, ax
+09B7 mov al, byte ptr es:[bx + 0x311]
+09BC cwde 
+09BD push ax
+09BE mov al, byte ptr [bp + 6]
+09C1 cwde 
+09C2 inc ax
+09C3 inc ax
+09C4 push ax
+09C5 mov al, byte ptr [bp + 6]   ;P
+09D9 cwde 
+09DA mov dx, 0x52f
+09DD mul dx
+09DF push es
+09E0 push bx
+09E1 mov bx, ax
+09E3 add bx, 0x3474
+09E7 push ds
+09E8 pop es
+09E9 mov al, byte ptr es:[bx + 0x10]
+09ED cwde 
+09EE mov dx, 3
+09F1 mul dx
+09F3 pop bx
+09F4 pop es
+09F5 add bx, ax
+09F7 mov al, byte ptr es:[bx + 0x313]
+09FC cwde 
+09FD push ax
+09FE pop ax   ;P
+0A10 add ax, word ptr es:[bx + 0x3c6]
+0A15 push ax
+0A16 mov ax, word ptr P[964]   ;P
+0A2C sub ax, word ptr [0x26ee]
+0A30 push ax
+0A31 lcall 0x2047, 0x257
+0A36 add sp, 0xa
+0A39 mov al, byte ptr [bp + 6]   ;P
+0A4D cwde 
+0A4E mov dx, 0x52f
+0A51 mul dx
+0A53 push es
+0A54 push bx
+0A55 mov bx, ax
+0A57 add bx, 0x3474
+0A5B push ds
+0A5C pop es
+0A5D mov al, byte ptr es:[bx + 0x10]
+0A61 cwde 
+0A62 mov dx, 3
+0A65 mul dx
+0A67 pop bx
+0A68 pop es
+0A69 add bx, ax
+0A6B mov al, byte ptr es:[bx + 0x313]
+0A70 cwde 
+0A71 mov si, ax
+0A73 jmp 0x1c37
+0A76 mov al, byte ptr es:[bx + 3]   ;P
+0A8B cwde 
+0A8C push ax
+0A8D mov al, byte ptr [bp + 6]   ;P
+0AA1 cwde 
+0AA2 mov dx, 0x52f
+0AA5 mul dx
+0AA7 push es
+0AA8 push bx
+0AA9 mov bx, ax
+0AAB add bx, 0x3474
+0AAF push ds
+0AB0 pop es
+0AB1 mov al, byte ptr es:[bx + 0x11]
+0AB5 cwde 
+0AB6 mov dx, 3
+0AB9 mul dx
+0ABB pop bx
+0ABC pop es
+0ABD add bx, ax
+0ABF mov al, byte ptr es:[bx + 0x320]
+0AC4 cwde 
+0AC5 push ax
+0AC6 mov al, byte ptr [bp + 6]
+0AC9 cwde 
+0ACA inc ax
+0ACB inc ax
+0ACC push ax
+0ACD mov al, byte ptr [bp + 6]   ;P
+0AE1 cwde 
+0AE2 mov dx, 0x52f
+0AE5 mul dx
+0AE7 push es
+0AE8 push bx
+0AE9 mov bx, ax
+0AEB add bx, 0x3474
+0AEF push ds
+0AF0 pop es
+0AF1 mov al, byte ptr es:[bx + 0x11]
+0AF5 cwde 
+0AF6 mov dx, 3
+0AF9 mul dx
+0AFB pop bx
+0AFC pop es
+0AFD add bx, ax
+0AFF mov al, byte ptr es:[bx + 0x322]
+0B04 cwde 
+0B05 push ax
+0B06 pop ax   ;P
+0B18 add ax, word ptr es:[bx + 0x3c6]
+0B1D push ax
+0B1E mov ax, word ptr P[964]   ;P
+0B34 sub ax, word ptr [0x26ee]
+0B38 push ax
+0B39 lcall 0x2047, 0x257
+0B3E add sp, 0xa
+0B41 mov al, byte ptr [bp + 6]   ;P
+0B55 cwde 
+0B56 mov dx, 0x52f
+0B59 mul dx
+0B5B push es
+0B5C push bx
+0B5D mov bx, ax
+0B5F add bx, 0x3474
+0B63 push ds
+0B64 pop es
+0B65 mov al, byte ptr es:[bx + 0x11]
+0B69 cwde 
+0B6A mov dx, 3
+0B6D mul dx
+0B6F pop bx
+0B70 pop es
+0B71 add bx, ax
+0B73 mov al, byte ptr es:[bx + 0x322]
+0B78 cwde 
+0B79 mov si, ax
+0B7B jmp 0x1c37
+0B7E mov al, byte ptr es:[bx + 3]   ;P
+0B93 cwde 
+0B94 push ax
+0B95 mov al, byte ptr [bp + 6]   ;P
+0BA9 cwde 
+0BAA mov dx, 0x52f
+0BAD mul dx
+0BAF push es
+0BB0 push bx
+0BB1 mov bx, ax
+0BB3 add bx, 0x3474
+0BB7 push ds
+0BB8 pop es
+0BB9 mov al, byte ptr es:[bx + 4]
+0BBD cwde 
+0BBE mov dx, 3
+0BC1 mul dx
+0BC3 pop bx
+0BC4 pop es
+0BC5 add bx, ax
+0BC7 mov al, byte ptr es:[bx + 0x221]
+0BCC cwde 
+0BCD push ax
+0BCE mov al, byte ptr [bp + 6]
+0BD1 cwde 
+0BD2 inc ax
+0BD3 inc ax
+0BD4 push ax
+0BD5 mov al, byte ptr [bp + 6]   ;P
+0BE9 cwde 
+0BEA mov dx, 0x52f
+0BED mul dx
+0BEF push es
+0BF0 push bx
+0BF1 mov bx, ax
+0BF3 add bx, 0x3474
+0BF7 push ds
+0BF8 pop es
+0BF9 mov al, byte ptr es:[bx + 4]
+0BFD cwde 
+0BFE mov dx, 3
+0C01 mul dx
+0C03 pop bx
+0C04 pop es
+0C05 add bx, ax
+0C07 mov al, byte ptr es:[bx + 0x223]
+0C0C cwde 
+0C0D push ax
+0C0E pop ax   ;P
+0C20 add ax, word ptr es:[bx + 0x3c6]
+0C25 push ax
+0C26 mov ax, word ptr P[964]   ;P
+0C3C sub ax, word ptr [0x26ee]
+0C40 push ax
+0C41 lcall 0x2047, 0x257
+0C46 add sp, 0xa
+0C49 mov al, byte ptr [bp + 6]   ;P
+0C5D cwde 
+0C5E mov dx, 0x52f
+0C61 mul dx
+0C63 push es
+0C64 push bx
+0C65 mov bx, ax
+0C67 add bx, 0x3474
+0C6B push ds
+0C6C pop es
+0C6D mov al, byte ptr es:[bx + 4]
+0C71 cwde 
+0C72 mov dx, 3
+0C75 mul dx
+0C77 pop bx
+0C78 pop es
+0C79 add bx, ax
+0C7B mov al, byte ptr es:[bx + 0x223]
+0C80 cwde 
+0C81 mov si, ax
+0C83 jmp 0x1c37
+0C86 mov al, byte ptr es:[bx + 3]   ;P
+0C9B cwde 
+0C9C push ax
+0C9D mov al, byte ptr [bp + 6]   ;P
+0CB1 cwde 
+0CB2 mov dx, 0x52f
+0CB5 mul dx
+0CB7 push es
+0CB8 push bx
+0CB9 mov bx, ax
+0CBB add bx, 0x3474
+0CBF push ds
+0CC0 pop es
+0CC1 mov al, byte ptr es:[bx + 5]
+0CC5 cwde 
+0CC6 mov dx, 3
+0CC9 mul dx
+0CCB pop bx
+0CCC pop es
+0CCD add bx, ax
+0CCF mov al, byte ptr es:[bx + 0x263]
+0CD4 cwde 
+0CD5 push ax
+0CD6 mov al, byte ptr [bp + 6]
+0CD9 cwde 
+0CDA inc ax
+0CDB inc ax
+0CDC push ax
+0CDD mov al, byte ptr [bp + 6]   ;P
+0CF1 cwde 
+0CF2 mov dx, 0x52f
+0CF5 mul dx
+0CF7 push es
+0CF8 push bx
+0CF9 mov bx, ax
+0CFB add bx, 0x3474
+0CFF push ds
+0D00 pop es
+0D01 mov al, byte ptr es:[bx + 5]
+0D05 cwde 
+0D06 mov dx, 3
+0D09 mul dx
+0D0B pop bx
+0D0C pop es
+0D0D add bx, ax
+0D0F mov al, byte ptr es:[bx + 0x265]
+0D14 cwde 
+0D15 push ax
+0D16 pop ax   ;P
+0D28 add ax, word ptr es:[bx + 0x3c6]
+0D2D push ax
+0D2E mov ax, word ptr P[964]   ;P
+0D44 sub ax, word ptr [0x26ee]
+0D48 push ax
+0D49 lcall 0x2047, 0x257
