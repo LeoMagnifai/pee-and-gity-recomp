@@ -24,7 +24,7 @@ Because *Pee & Gity Special: Recompiled* renders the original 320×200 256-color
 
 - **Windows:** Windows 10 or Windows 11 (64-bit)
 - **Linux:** Any modern 64-bit Linux distribution with SDL2 (`libsdl2-2.0`)
-- **Hardware:** Any x86-64 CPU and basic SDL2-compatible GPU/display driver
+- **Hardware:** Any x86-64 CPU and basic SDL2 and DirectX 9 compatible GPU/display driver. 
 
 ---
 
@@ -70,7 +70,7 @@ While this port strives to preserve the charm of the 1994 original, numerous del
 - **Pause Feature:** Pressing `Enter` pauses and resumes gameplay.
 - **Unlockable Stage Select (`1–7`):** Direct stage jumping via number keys `1–7` is now an unlockable bonus earned by beating the game on **Hard** difficulty.
 - **HUD Enhancements:** Added an **item name panel** to the HUD and a **Stage Clear** banner when finishing a stage.
-- 
+
 ### Visuals, Cutscenes & Presentation
 - **Unskippable Mid-Game Cutscenes:** Story cutscenes following Stage 5 and Stage 6 are now unskippable so players don't accidentally skip past them; the opening intro remains skippable with any key (or disabled globally with `--no-movies`).
 - **Bug Fixes:** Fixed hit sparks occasionally getting stuck permanently on screen (now also cleared by a real-time timer) and fixed a Stage 1→2 transition bug where stale interpolation snapshots caused enemy sprites to briefly appear in the player's position.
@@ -105,7 +105,7 @@ While this port strives to preserve the charm of the 1994 original, numerous del
 
 Original Game: Pee & Gity Special (1994) by Family Production
 
-Port Curator, Testing & Direction: Vladimir Rustamov (Untamed Heart)
+Port Curator, Testing & Direction: Vladimir Rustamov of Untamed Heart
 
 AI-Assisted Reverse Engineering & Development: Claude (Anthropic — Sonnet 5.5 & Opus 5.5)
 
