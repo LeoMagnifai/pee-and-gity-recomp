@@ -94,7 +94,6 @@ While this port strives to preserve the charm of the 1994 original, numerous del
 | Attack / Pick Up / Throw (`A`) | `Z` or `Space` | `F` (also joins via `PUSH START`) |
 | Jump (`B`) | `X` | `G` |
 | Special Attack / Mech Suit (`C`) | `C` | `H` |
-| Special Attack (HP cost) | `A` + `B` | `A` + `B` |
 
 **System & Utility Keys:**
 - `Enter` — Pause / Resume
