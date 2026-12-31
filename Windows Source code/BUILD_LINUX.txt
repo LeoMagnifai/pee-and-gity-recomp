@@ -1,0 +1,6 @@
+Building on Linux:
+  sudo apt install g++ make libsdl2-dev     # or the equivalent for your distribution
+  cd engine && make
+This produces engine/pg_port. Run: ./pg_port <folder_with_DATA.DAT> (e.g. the game folder from the Windows/Linux package);
+the assets/ directory is looked up next to it (../assets and assets).
+For portability: CXXFLAGS="-static-libgcc -static-libstdc++" make
