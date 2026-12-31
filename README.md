@@ -85,7 +85,7 @@ While this port strives to preserve the charm of the 1994 original, numerous del
 
 ## Controls and Command-Line Options
 
-### Default Controls
+### Default Controls (Taiwanese version)
 
 | Action | Player 1 | Player 2 |
 |---|---|---|
