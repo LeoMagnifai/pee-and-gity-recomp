@@ -24,7 +24,7 @@ You need to move all the original game files into the "game" folder. The origina
 
 ## System Requirements
 
-Because *Pee & Gity Special: Recompiled* renders the original 320×200 256-color framebuffer using SDL2, it runs effortlessly on virtually any modern PC:
+Because *Pee & Gity Special: Extended* renders the original 320×200 256-color framebuffer using SDL2, it runs effortlessly on virtually any modern PC:
 
 - **Windows:** Windows 10 or Windows 11 (64-bit)
 - **Linux:** Any modern 64-bit Linux distribution with SDL2 (`libsdl2-2.0`)
