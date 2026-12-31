@@ -1,6 +1,6 @@
 **Pee & Gity Special (Extended)** was created to run a classic 1994 Korean game by Family Production on modern Windows and Linux systems. At the moment, the project runs only on the x86-64 architecture. Created by Vladimir Rustamov and developed on the Claude platform in October-December 2026.
 
-## What do I need to do to play Pi & Giti Special (Extended)?
+## What do I need to do to play Pe & Gity Special (Extended)?
 
 You need to move all the original game files into the "game" folder. The original MS-DOS title had a Korean and a Taiwanese releases. You can pick either of these, this recompilation is fully compatible with both of the two.
 
