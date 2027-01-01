@@ -1,4 +1,4 @@
-**Pee & Gity Special (Extended)** was created to run a classic 1994 Korean game by Family Production on modern Windows and Linux systems. At the moment, the project runs only on the x86-64 architecture. Created by Vladimir Rustamov and developed on the Claude platform in October-December 2026.
+**Pee & Gity Special (Extended)** was created to run a classic 1994 Korean game by Family Production on modern Windows and Linux systems. At the moment, the project runs only on the x86-64 architecture. It is fully playable from start to finish. Created by Vladimir Rustamov and developed on the Claude platform in October-December 2026.
 
 ## What do I need to do to play Pee & Gity Special (Extended)?
 
